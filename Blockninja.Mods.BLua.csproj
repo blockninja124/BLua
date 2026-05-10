@@ -49,14 +49,10 @@
     <Analyzer Include="/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.UIToolkit.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Assets/Mods/BLua/Scripts/Scripter/MultiLineTextComponent.cs" />
     <Compile Include="Assets/Mods/BLua/Scripts/BLuaMod.cs" />
     <Compile Include="Assets/Mods/BLua/Scripts/Scripter/UI/ScripterFragment.cs" />
-    <Compile Include="Assets/Mods/BLua/Scripts/Scripter/MultiLineTextConfigurator.cs" />
     <Compile Include="Assets/Mods/BLua/Scripts/Scripter/ScripterConfigurator.cs" />
     <Compile Include="Assets/Mods/BLua/Scripts/Scripter/UI/ScripterUIConfigurator.cs" />
-    <Compile Include="Assets/Mods/BLua/Scripts/Scripter/UI/MultiLineTextInputFragment.cs" />
-    <Compile Include="Assets/Mods/BLua/Scripts/Scripter/UI/MultiLineTextUIConfigurator.cs" />
     <Compile Include="Assets/Mods/BLua/Scripts/Scripter/Scripter.cs" />
     <Compile Include="Assets/Mods/BLua/Scripts/Scripter/ScripterSpec.cs" />
   </ItemGroup>
@@ -3214,6 +3210,13 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Content Include="Assets\Mods\BLua\Localizations\enUS.csv" />
+    <Content Include="Assets\Mods\BLua\Localizations\enUS.csv.meta" />
+    <Content Include="Assets\Mods\BLua\UI\Views.meta" />
+    <Content Include="Assets\Mods\BLua\UI\Views\Game.meta" />
+    <Content Include="Assets\Mods\BLua\UI\Views\Game\EntityPanel.meta" />
+    <Content Include="Assets\Mods\BLua\UI\Views\Game\EntityPanel\ScripterFragment.uxml.txt" />
+    <Content Include="Assets\Mods\BLua\UI\Views\Game\EntityPanel\ScripterFragment.uxml.txt.meta" />
   </ItemGroup>
   <Import Project="Sdk.targets" Sdk="Microsoft.NET.Sdk" />
   <ItemGroup>
@@ -3225,5 +3228,8 @@
     <ProjectCapability Remove="ReferenceManagerCOM" />
     <ProjectCapability Remove="AssemblyReferences" />
     <ProjectCapability Remove="ReferenceManagerAssemblies" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Assets\Mods\BLua\Data\" />
   </ItemGroup>
 </Project>

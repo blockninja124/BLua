@@ -4,6 +4,7 @@
     <Style src="/Assets/Resources/UI/Views/Common/EntityPanel/EntityPanelCommonStyle.uss" />
     <Style src="/Assets/Resources/UI/Views/Game/EntityPanel/EntityPanelGameStyle.uss" />
     <cui:NineSliceVisualElement name="ScripterFragment" class="entity-sub-panel bg-sub-box--green">
+        <cui:NineSliceTextField name="Code" multiline="true" vertical-scroller-visibility="Auto" class="text-field text-field--large scroll--green-decorated steam-workshop-upload-panel__changelog" />
         <Timberborn.DropdownSystem.Dropdown name="Mode" force-label="true" class="game-dropdown standard-automation-dropdown" />
         <Timberborn.AutomationUI.TransmitterSelector name="InputA" label-loc-key="Automation.Input.A" />
         <Timberborn.AutomationUI.TransmitterSelector name="InputB" label-loc-key="Automation.Input.B" />

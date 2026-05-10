@@ -28,6 +28,7 @@ namespace Mods.BLua.Scripts.Scripter.UI
         public Scripter _relay;
         public bool _showInputB;
         public Automator _lastInputB;
+        public TextField _textField;
 
         public ScripterFragment(
           VisualElementLoader visualElementLoader,
@@ -45,7 +46,8 @@ namespace Mods.BLua.Scripts.Scripter.UI
 
         public VisualElement InitializeFragment()
         {
-          this._root = this._visualElementLoader.LoadVisualElement("Game/EntityPanel/RelayFragment");
+          this._root = this._visualElementLoader.LoadVisualElement("Game/EntityPanel/ScripterFragment");
+          this._textField = this._root.Q<TextField>("Code", (string) null);
           this._modeDropdown = this._root.Q<Dropdown>("Mode", (string) null);
           this._modeDropdownProvider = this._enumDropdownProviderFactory.CreateLocalized<RelayMode>((Func<RelayMode>) (() => this._relay.Mode), (Action<RelayMode>) (relayMode => this._relay.SetMode(relayMode)), RelayFragment.RelayModeLocKeyPrefix);
           this._inputASelector = this._root.Q<TransmitterSelector>("InputA", (string) null);
@@ -62,6 +64,7 @@ namespace Mods.BLua.Scripts.Scripter.UI
           if (!entity.TryGetComponent<Scripter>(out this._relay))
             return;
           this._root.ToggleDisplayStyle(true);
+          this._textField.value = "test";
           this._dropdownItemsSetter.SetItems(this._modeDropdown, (IExtendedDropdownProvider) this._modeDropdownProvider);
           this._inputASelector.Show((BaseComponent) this._relay);
           this._inputBSelector.Show((BaseComponent) this._relay);
@@ -103,5 +106,7 @@ namespace Mods.BLua.Scripts.Scripter.UI
           this._inputBSelector.ClearItems();
           this._root.ToggleDisplayStyle(false);
         }
+        
+        
     }
 }
