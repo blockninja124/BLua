@@ -1,0 +1,13 @@
+.idea
+.vscode
+Library
+Logs
+Packages
+Temp
+ProjectSettings
+UIElementsSchema
+UserSettings
+/Assets/Plugins
+/Assets/Tools
+/Assets/Rendering
+*.meta

@@ -1,0 +1,3182 @@
+﻿<Project>
+  <!-- Generated file, do not modify, your changes will be overwritten (use AssetPostprocessor.OnGeneratedCSProject) -->
+  <PropertyGroup>
+    <BaseIntermediateOutputPath>Temp/obj/$(MSBuildProjectName)</BaseIntermediateOutputPath>
+    <IntermediateOutputPath>$(BaseIntermediateOutputPath)</IntermediateOutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <UseCommonOutputDirectory>true</UseCommonOutputDirectory>
+    <OutputPath>Temp/bin/Debug/</OutputPath>
+  </PropertyGroup>
+  <Import Project="Sdk.props" Sdk="Microsoft.NET.Sdk" />
+  <ItemGroup>
+    <ProjectCapability Include="Unity" />
+    <ProjectCapability Include="EnableOnDemandExcludedFolderLoading" />
+  </ItemGroup>
+  <PropertyGroup>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <EnableDefaultItems>false</EnableDefaultItems>
+    <LangVersion>9.0</LangVersion>
+    <RootNamespace></RootNamespace>
+    <OutputType>Library</OutputType>
+    <AssemblyName>Timberborn.ModExamples.ShantySpeaker</AssemblyName>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <BaseDirectory>.</BaseDirectory>
+  </PropertyGroup>
+  <PropertyGroup>
+    <NoWarn>0169;USG0001</NoWarn>
+    <DefineConstants>UNITY_6000_3_6;UNITY_6000_3;UNITY_6000;UNITY_5_3_OR_NEWER;UNITY_5_4_OR_NEWER;UNITY_5_5_OR_NEWER;UNITY_5_6_OR_NEWER;UNITY_2017_1_OR_NEWER;UNITY_2017_2_OR_NEWER;UNITY_2017_3_OR_NEWER;UNITY_2017_4_OR_NEWER;UNITY_2018_1_OR_NEWER;UNITY_2018_2_OR_NEWER;UNITY_2018_3_OR_NEWER;UNITY_2018_4_OR_NEWER;UNITY_2019_1_OR_NEWER;UNITY_2019_2_OR_NEWER;UNITY_2019_3_OR_NEWER;UNITY_2019_4_OR_NEWER;UNITY_2020_1_OR_NEWER;UNITY_2020_2_OR_NEWER;UNITY_2020_3_OR_NEWER;UNITY_2021_1_OR_NEWER;UNITY_2021_2_OR_NEWER;UNITY_2021_3_OR_NEWER;UNITY_2022_1_OR_NEWER;UNITY_2022_2_OR_NEWER;UNITY_2022_3_OR_NEWER;UNITY_2023_1_OR_NEWER;UNITY_2023_2_OR_NEWER;UNITY_2023_3_OR_NEWER;UNITY_6000_0_OR_NEWER;UNITY_6000_1_OR_NEWER;UNITY_6000_2_OR_NEWER;UNITY_6000_3_OR_NEWER;PLATFORM_ARCH_64;UNITY_64;UNITY_INCLUDE_TESTS;ENABLE_AUDIO;ENABLE_AUDIO_SCRIPTABLE_PIPELINE;ENABLE_CACHING;ENABLE_CLOTH;ENABLE_MICROPHONE;ENABLE_MULTIPLE_DISPLAYS;ENABLE_PHYSICS;ENABLE_TEXTURE_STREAMING;ENABLE_VIRTUALTEXTURING;ENABLE_LZMA;ENABLE_UNITYEVENTS;ENABLE_VR;ENABLE_WEBCAM;ENABLE_UNITYWEBREQUEST;ENABLE_WWW;ENABLE_CLOUD_SERVICES;ENABLE_CLOUD_SERVICES_ADS;ENABLE_CLOUD_SERVICES_USE_WEBREQUEST;ENABLE_UNITY_CONSENT;ENABLE_UNITY_CLOUD_IDENTIFIERS;ENABLE_CLOUD_SERVICES_CRASH_REPORTING;ENABLE_CLOUD_SERVICES_PURCHASING;ENABLE_CLOUD_SERVICES_ANALYTICS;ENABLE_CLOUD_SERVICES_BUILD;ENABLE_EDITOR_GAME_SERVICES;ENABLE_UNITY_GAME_SERVICES_ANALYTICS_SUPPORT;ENABLE_CLOUD_LICENSE;ENABLE_EDITOR_HUB_LICENSE;ENABLE_WEBSOCKET_CLIENT;ENABLE_GENERATE_NATIVE_PLUGINS_FOR_ASSEMBLIES_API;ENABLE_DIRECTOR_AUDIO;ENABLE_DIRECTOR_TEXTURE;ENABLE_MANAGED_JOBS;ENABLE_MANAGED_TRANSFORM_JOBS;ENABLE_MANAGED_ANIMATION_JOBS;ENABLE_MANAGED_AUDIO_JOBS;ENABLE_MANAGED_UNITYTLS;INCLUDE_DYNAMIC_GI;ENABLE_SCRIPTING_GC_WBARRIERS;PLATFORM_SUPPORTS_MONO;RENDER_SOFTWARE_CURSOR;ENABLE_MARSHALLING_TESTS;ENABLE_VIDEO;ENABLE_NAVIGATION_OFFMESHLINK_TO_NAVMESHLINK;ENABLE_ACCELERATOR_CLIENT_DEBUGGING;TEXTCORE_1_0_OR_NEWER;EDITOR_ONLY_NAVMESH_BUILDER_DEPRECATED;PLATFORM_STANDALONE_LINUX;PLATFORM_STANDALONE;UNITY_STANDALONE_LINUX;UNITY_STANDALONE;UNITY_STANDALONE_LINUX_API;ENABLE_RUNTIME_GI;ENABLE_MOVIES;ENABLE_NETWORK;ENABLE_CRUNCH_TEXTURE_COMPRESSION;ENABLE_CLUSTER_SYNC;ENABLE_CLUSTERINPUT;ENABLE_SPATIALTRACKING;ENABLE_MODULAR_UNITYENGINE_ASSEMBLIES;PLATFORM_SUPPORTS_SPLIT_GRAPHICS_JOBS;PLATFORM_USES_EXPLICIT_MEMORY_MANAGER_INITIALIZER;PLATFORM_SUPPORTS_DISPLAYINFO_API;ENABLE_MONO;NET_STANDARD_2_0;NET_STANDARD;NET_STANDARD_2_1;NETSTANDARD;NETSTANDARD2_1;ENABLE_PROFILER;DEBUG;TRACE;UNITY_ASSERTIONS;UNITY_EDITOR;UNITY_EDITOR_64;UNITY_EDITOR_LINUX;ENABLE_UNITY_COLLECTIONS_CHECKS;ENABLE_BURST_AOT;UNITY_TEAM_LICENSE;ENABLE_CUSTOM_RENDER_TEXTURE;ENABLE_DIRECTOR;ENABLE_LOCALIZATION;ENABLE_SPRITES;ENABLE_TERRAIN;ENABLE_TILEMAP;ENABLE_TIMELINE;ENABLE_INPUT_SYSTEM;TEXTCORE_FONT_ENGINE_1_5_OR_NEWER;TEXTCORE_TEXT_ENGINE_1_5_OR_NEWER;TEXTCORE_FONT_ENGINE_1_6_OR_NEWER;STEAMWORKS_NET;UNITY_POST_PROCESSING_STACK_V2;CSHARP_7_OR_LATER;CSHARP_7_3_OR_NEWER</DefineConstants>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <NoStandardLibraries>true</NoStandardLibraries>
+    <NoStdLib>true</NoStdLib>
+    <NoConfig>true</NoConfig>
+    <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>
+    <MSBuildWarningsAsMessages>MSB3277</MSBuildWarningsAsMessages>
+  </PropertyGroup>
+  <PropertyGroup>
+    <UnityProjectGenerator>Package</UnityProjectGenerator>
+    <UnityProjectGeneratorVersion>2.0.26</UnityProjectGeneratorVersion>
+    <UnityProjectGeneratorStyle>SDK</UnityProjectGeneratorStyle>
+    <UnityProjectType>Game:1</UnityProjectType>
+    <UnityBuildTarget>StandaloneLinux64:24</UnityBuildTarget>
+    <UnityVersion>6000.3.6f1</UnityVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Analyzer Include="/home/brickyboy/.vscode/extensions/visualstudiotoolsforunity.vstuc-1.2.2/Analyzers/Microsoft.Unity.Analyzers.dll" />
+    <Analyzer Include="/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.SourceGenerators.dll" />
+    <Analyzer Include="/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.Properties.SourceGenerator.dll" />
+    <Analyzer Include="/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.UIToolkit.SourceGenerator.dll" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Assets/Mods/ShantySpeaker/Scripts/ShantySpeakerConfigurator.cs" />
+    <Compile Include="Assets/Mods/ShantySpeaker/Scripts/FinishableBuildingSoundPlayer.cs" />
+    <Compile Include="Assets/Mods/ShantySpeaker/Scripts/FinishableBuildingSoundPlayerSpec.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Assets/Mods/ShantySpeaker/Scripts/Timberborn.ModExamples.ShantySpeaker.asmdef" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="UnityEngine">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AccessibilityModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.AccessibilityModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AdaptivePerformanceModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.AdaptivePerformanceModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.AnimationModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AssetBundleModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.AssetBundleModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AudioModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.AudioModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ClusterInputModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.ClusterInputModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ClusterRendererModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.ClusterRendererModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ContentLoadModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.ContentLoadModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.CoreModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CrashReportingModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.CrashReportingModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.DSPGraphModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.DSPGraphModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.DirectorModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.DirectorModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.GIModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.GIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.GameCenterModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.GameCenterModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.GraphicsStateCollectionSerializerModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.GraphicsStateCollectionSerializerModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.GridModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.GridModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.HierarchyCoreModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.HierarchyCoreModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.HotReloadModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.HotReloadModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.IMGUIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.IdentifiersModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.IdentifiersModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ImageConversionModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.ImageConversionModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.InputModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.InputModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.InputForUIModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.InputForUIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.InputLegacyModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.InputLegacyModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.JSONSerializeModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.JSONSerializeModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.LocalizationModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.LocalizationModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.MarshallingModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.MarshallingModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.MultiplayerModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.MultiplayerModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ParticleSystemModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.ParticleSystemModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PerformanceReportingModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.PerformanceReportingModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.PhysicsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsBackendPhysXModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.PhysicsBackendPhysXModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PropertiesModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.PropertiesModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.RenderAs2DModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.RenderAs2DModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ScreenCaptureModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.ScreenCaptureModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ShaderRuntimeModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.ShaderRuntimeModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ShaderVariantAnalyticsModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.ShaderVariantAnalyticsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SharedInternalsModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.SharedInternalsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SpriteMaskModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.SpriteMaskModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SpriteShapeModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.SpriteShapeModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.StreamingModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.StreamingModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SubstanceModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.SubstanceModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SubsystemsModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.SubsystemsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TLSModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.TLSModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TerrainModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.TerrainModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextCoreFontEngineModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.TextCoreFontEngineModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextCoreTextEngineModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.TextCoreTextEngineModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.TextRenderingModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.UIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UIElementsModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.UIElementsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UmbraModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.UmbraModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityAnalyticsCommonModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityAnalyticsCommonModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityConnectModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityConnectModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityConsentModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityConsentModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityCurlModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityCurlModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestAssetBundleModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestAssetBundleModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestAudioModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestAudioModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestWWWModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestWWWModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.VFXModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.VFXModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.VectorGraphicsModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.VectorGraphicsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.VideoModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.VideoModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.VirtualTexturingModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEngine.VirtualTexturingModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.AccessibilityModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.AccessibilityModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.AdaptivePerformanceModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.AdaptivePerformanceModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.AssetComplianceModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.AssetComplianceModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.BuildProfileModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.BuildProfileModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.ClothModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.ClothModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.CoreBusinessMetricsModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.CoreBusinessMetricsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.CoreModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.CoreModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.DeviceSimulatorModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.DeviceSimulatorModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.DiagnosticsModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.DiagnosticsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.EditorToolbarModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.EditorToolbarModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.EmbreeModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.EmbreeModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.GIModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.GIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.GraphViewModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.GraphViewModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.GraphicsStateCollectionSerializerModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.GraphicsStateCollectionSerializerModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.GridAndSnapModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.GridAndSnapModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.GridModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.GridModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.HierarchyModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.HierarchyModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.InAppPurchasingModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.InAppPurchasingModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.LevelPlayModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.LevelPlayModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.MediaModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.MediaModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.MultiplayerModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.MultiplayerModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.Physics2DModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.Physics2DModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.PhysicsModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.PhysicsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.PlayModeModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.PlayModeModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.PresetsUIModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.PresetsUIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.PropertiesModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.PropertiesModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.QuickSearchModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.QuickSearchModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.SafeModeModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.SafeModeModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.SceneTemplateModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.SceneTemplateModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.SceneViewModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.SceneViewModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.ShaderBuildSettingsModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.ShaderBuildSettingsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.ShaderCompilationModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.ShaderCompilationModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.ShaderFoundryModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.ShaderFoundryModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.SketchUpModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.SketchUpModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.SpriteMaskModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.SpriteMaskModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.SpriteShapeModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.SpriteShapeModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.SubstanceModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.SubstanceModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.TerrainModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.TerrainModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.TextCoreFontEngineModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.TextCoreFontEngineModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.TextCoreTextEngineModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.TextCoreTextEngineModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.TextRenderingModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.TextRenderingModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.TilemapModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.TilemapModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.TreeModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.TreeModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.UIAutomationModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.UIAutomationModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.UIBuilderModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.UIBuilderModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.UIElementsModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.UIElementsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.UIElementsSamplesModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.UIElementsSamplesModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.UIToolkitAuthoringModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.UIToolkitAuthoringModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.UmbraModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.UmbraModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.UnityConnectModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.UnityConnectModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.VFXModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.VFXModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.VectorGraphicsModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.VectorGraphicsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.VideoModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.VideoModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.XRModule">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEngine/UnityEditor.XRModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.Graphs">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/Managed/UnityEditor.Graphs.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.WindowsStandalone.Extensions">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.LinuxStandalone.Extensions">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/UnityEditor.LinuxStandalone.Extensions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Collections.LowLevel.ILSupport">
+      <HintPath>Library/PackageCache/com.unity.collections@aea9d3bd5e19/Unity.Collections.LowLevel.ILSupport/Unity.Collections.LowLevel.ILSupport.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="nunit.framework">
+      <HintPath>Library/PackageCache/com.unity.ext.nunit@ec2d0043d6fc/net40/unity-custom/nunit.framework.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.Hashing">
+      <HintPath>Library/PackageCache/com.unity.collections@aea9d3bd5e19/Unity.Collections.Tests/System.IO.Hashing/System.IO.Hashing.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Mono.Cecil">
+      <HintPath>Library/PackageCache/com.unity.nuget.mono-cecil@ecb9724e46ff/Mono.Cecil.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe">
+      <HintPath>Library/PackageCache/com.unity.collections@aea9d3bd5e19/Unity.Collections.Tests/System.Runtime.CompilerServices.Unsafe/System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="AWSSDK.Core">
+      <HintPath>Assets/Plugins/Timberborn/AWSSDK.Core.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.HousingBatchControl">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.HousingBatchControl.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BatchControl">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BatchControl.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Bots">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Bots.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Debugging">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Debugging.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SliderToggleSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SliderToggleSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.AutosavingUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.AutosavingUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BlockSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BlockSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SoakedEffects">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SoakedEffects.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Workshops">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Workshops.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GameOver">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GameOver.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BrushesUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BrushesUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.KeyBindingSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.KeyBindingSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.LinkedBuildingSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.LinkedBuildingSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WaterBuildings">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WaterBuildings.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GameSaveRuntimeSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GameSaveRuntimeSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BlockingSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BlockingSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Pollination">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Pollination.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GameFactionSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GameFactionSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GameDistrictsMigration">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GameDistrictsMigration.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GameBlockObjectButtonsSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GameBlockObjectButtonsSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ScienceSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ScienceSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ConstructionGuidelines">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ConstructionGuidelines.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.NeedApplication">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.NeedApplication.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.EntityNamingUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.EntityNamingUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.AttractionsBatchControl">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.AttractionsBatchControl.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.RangedEffectSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.RangedEffectSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.StockpileVisualizationUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.StockpileVisualizationUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapItemsUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MapItemsUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Wonders">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Wonders.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.PopulationStatisticsSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.PopulationStatisticsSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.DemolishingToolGroupSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.DemolishingToolGroupSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.RuinsUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.RuinsUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GameDistricts">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GameDistricts.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TutorialSteps">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TutorialSteps.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapEditorSimulationSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MapEditorSimulationSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ReservableSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ReservableSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TimeSpeedButtonSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TimeSpeedButtonSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ModelHiding">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ModelHiding.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.PlayerDataSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.PlayerDataSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.UncuttableYielding">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.UncuttableYielding.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.NotificationSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.NotificationSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.ObjectPool">
+      <HintPath>Assets/Plugins/Timberborn/Microsoft.Extensions.ObjectPool.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.HttpApiSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.HttpApiSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Localization">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Localization.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Rendering">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Rendering.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TerrainSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TerrainSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="protobuf-net.Core">
+      <HintPath>Assets/Plugins/Timberborn/protobuf-net.Core.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SteamWorkshopMapUploadingUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SteamWorkshopMapUploadingUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Effects">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Effects.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Common">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Common.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SteamWorkshopMapDownloadingUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SteamWorkshopMapDownloadingUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SoilBarrierSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SoilBarrierSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.AttractionsUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.AttractionsUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="AWSSDK.S3">
+      <HintPath>Assets/Plugins/Timberborn/AWSSDK.S3.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MainMenuPanels">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MainMenuPanels.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapEditorWaterSourceSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MapEditorWaterSourceSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SaveMetadataSaving">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SaveMetadataSaving.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TimeSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TimeSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.DuplicationSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.DuplicationSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Beavers">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Beavers.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BlueprintSystem.Editor">
+      <HintPath>Assets/Tools/ImportedAssets/Editor/Resources/EditorDll/Timberborn.BlueprintSystem.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Navigation">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Navigation.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.LanguageUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.LanguageUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WeatherSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WeatherSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="protobuf-net">
+      <HintPath>Assets/Plugins/Timberborn/protobuf-net.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ResourceCountingSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ResourceCountingSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.StatusSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.StatusSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.AssetSystem.Editor">
+      <HintPath>Assets/Tools/ImportedAssets/Editor/Resources/EditorDll/Timberborn.AssetSystem.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.RootProviders">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.RootProviders.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GameStockpiles">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GameStockpiles.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapThumbnail">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MapThumbnail.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.PlantingUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.PlantingUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.DwellingSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.DwellingSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BuilderHubSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BuilderHubSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.NaturalResourcesModelSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.NaturalResourcesModelSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ModManagerScene">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ModManagerScene.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.InventorySystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.InventorySystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.RecoveredGoodSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.RecoveredGoodSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GameFactionSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GameFactionSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GameScene">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GameScene.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MechanicalConnectorSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MechanicalConnectorSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.FieldsUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.FieldsUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.LaborSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.LaborSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapRepositorySystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MapRepositorySystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.IntroSettingsSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.IntroSettingsSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.StockpilePriorityUISystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.StockpilePriorityUISystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Console">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Console.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BlockObjectTools">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BlockObjectTools.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TerrainNavigationSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TerrainNavigationSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GoodsMapEditor">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GoodsMapEditor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ActivatorSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ActivatorSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.StorageBatchControl">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.StorageBatchControl.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SimpleOutputBuildingsUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SimpleOutputBuildingsUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.EntitySystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.EntitySystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MainMenuSceneLoading">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MainMenuSceneLoading.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.DropdownSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.DropdownSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.YielderFinding">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.YielderFinding.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SettlementStatistics">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SettlementStatistics.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Yielding">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Yielding.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.PlantingEffects">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.PlantingEffects.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.NaturalResourcesReproduction">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.NaturalResourcesReproduction.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ScreenCapturing">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ScreenCapturing.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GameDistrictsMigrationBatchControl">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GameDistrictsMigrationBatchControl.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapEditorPlacementRandomizingUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MapEditorPlacementRandomizingUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.RelationSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.RelationSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TopBarSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TopBarSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.StartingLocationSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.StartingLocationSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WorldSerialization">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WorldSerialization.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapEditorPersistenceUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MapEditorPersistenceUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TimbermeshDTO">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TimbermeshDTO.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.NeedCollectionSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.NeedCollectionSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Forestry.Editor">
+      <HintPath>Assets/Tools/ImportedAssets/Editor/Resources/EditorDll/Timberborn.Forestry.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ErrorReportingUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ErrorReportingUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WaterContaminationBuildingsUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WaterContaminationBuildingsUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GameStartup">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GameStartup.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.AreaSelectionSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.AreaSelectionSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SteamWorkshopUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SteamWorkshopUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TerrainSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TerrainSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapEditorStockpilesUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MapEditorStockpilesUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Reproduction">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Reproduction.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ConstructionSitesUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ConstructionSitesUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BotsUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BotsUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BlockObjectPickingSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BlockObjectPickingSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ScreenSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ScreenSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapEditorSimulationSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MapEditorSimulationSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>Assets/Plugins/Timberborn/Newtonsoft.Json.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MortalSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MortalSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BlueprintSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BlueprintSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GameSaveRepositorySystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GameSaveRepositorySystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Buildings">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Buildings.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.CursorToolSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.CursorToolSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GraphicsQualitySystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GraphicsQualitySystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Collections.Immutable">
+      <HintPath>Assets/Plugins/Timberborn/System.Collections.Immutable.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.NaturalResourcesMoistureUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.NaturalResourcesMoistureUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.IlluminationUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.IlluminationUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.UndoSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.UndoSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BlockObstacles">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BlockObstacles.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SaveMetadataSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SaveMetadataSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapEditorSceneLoading">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MapEditorSceneLoading.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WaterContaminationBuildings">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WaterContaminationBuildings.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GameSound">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GameSound.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.AssetSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.AssetSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.PathSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.PathSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Achievements">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Achievements.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.LevelVisibilitySystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.LevelVisibilitySystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SelectionToolSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SelectionToolSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.FactionValidators">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.FactionValidators.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TailDecalSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TailDecalSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SlotSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SlotSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ConstructionGuidelinesUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ConstructionGuidelinesUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.LevelVisibilitySystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.LevelVisibilitySystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.DistributionSystemBatchControl">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.DistributionSystemBatchControl.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapMetadataSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MapMetadataSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.StockpilesUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.StockpilesUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.NeedSpecs">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.NeedSpecs.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.NaturalResourcesLifecycleUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.NaturalResourcesLifecycleUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TemplateInstantiation">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TemplateInstantiation.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.DwellingSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.DwellingSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.StatusSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.StatusSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.DuplicationSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.DuplicationSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.EntityUndoSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.EntityUndoSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BuildingRange">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BuildingRange.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.NaturalResourcesLifecycleModelSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.NaturalResourcesLifecycleModelSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.CameraSettingsSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.CameraSettingsSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BlockSystemNavigation.Editor">
+      <HintPath>Assets/Tools/ImportedAssets/Editor/Resources/EditorDll/Timberborn.BlockSystemNavigation.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.PrioritySystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.PrioritySystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.LinkedBuildingSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.LinkedBuildingSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.HazardousWeatherSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.HazardousWeatherSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TickSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TickSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SteamWorkshopModUploadingUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SteamWorkshopModUploadingUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ToolSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ToolSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GoodCollectionSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GoodCollectionSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.DistributionSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.DistributionSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Automation">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Automation.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapIndexSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MapIndexSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.FireworkSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.FireworkSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ThumbnailSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ThumbnailSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.LocalizationSerialization">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.LocalizationSerialization.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.RuinsModelShuffling">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.RuinsModelShuffling.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.AchievementSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.AchievementSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.CharacterNavigation">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.CharacterNavigation.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GameWaterSourceSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GameWaterSourceSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ErrorReporting">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ErrorReporting.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ToolSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ToolSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TutorialSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TutorialSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SimpleOutputBuildings">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SimpleOutputBuildings.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.HaulingUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.HaulingUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.FileBrowsing">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.FileBrowsing.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.UISound">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.UISound.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GameWonderCompletion">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GameWonderCompletion.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.UIFormatters">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.UIFormatters.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TemplateAttachmentSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TemplateAttachmentSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WaterWorkshops">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WaterWorkshops.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BotsUpkeep">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BotsUpkeep.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Persistence">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Persistence.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.NaturalResources">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.NaturalResources.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BehaviorSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BehaviorSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BeaverContaminationSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BeaverContaminationSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MainMenuScene">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MainMenuScene.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.StockpileVisualization">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.StockpileVisualization.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.PathSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.PathSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Illumination">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Illumination.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SteamAchievementSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SteamAchievementSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Goods">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Goods.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SaveThumbnailCapturing">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SaveThumbnailCapturing.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BeaverBehavior">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BeaverBehavior.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.RecoverableGoodSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.RecoverableGoodSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Wandering">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Wandering.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.PowerGeneration">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.PowerGeneration.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.CoreSound">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.CoreSound.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ForestryUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ForestryUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GoodConsumingBuildingSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GoodConsumingBuildingSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BlockObjectModelSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BlockObjectModelSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GoodsUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GoodsUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapEditorPersistence">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MapEditorPersistence.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BuilderPrioritySystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BuilderPrioritySystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ReproductionUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ReproductionUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SerializationSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SerializationSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapRepositorySystem.Editor">
+      <HintPath>Assets/Tools/ImportedAssets/Editor/Resources/EditorDll/Timberborn.MapRepositorySystem.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TitleScreenUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TitleScreenUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.FireworkSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.FireworkSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapEditorPlacementRandomizing">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MapEditorPlacementRandomizing.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TerrainPhysics">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TerrainPhysics.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SleepSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SleepSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WaterSystemRendering">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WaterSystemRendering.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TemplateSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TemplateSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.UnderstructureSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.UnderstructureSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.NeedBehaviorSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.NeedBehaviorSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.AutomationBuildings">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.AutomationBuildings.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WaterBuildingsUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WaterBuildingsUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Population">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Population.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.InventoryNeedSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.InventoryNeedSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.NaturalResourcesContamination">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.NaturalResourcesContamination.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SteamWorkshopModDownloading">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SteamWorkshopModDownloading.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.NaturalResourcesUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.NaturalResourcesUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.FactionSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.FactionSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BotBehavior">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BotBehavior.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.LifeSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.LifeSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.CharacterMovementSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.CharacterMovementSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Language">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Language.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapThumbnailCapturing">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MapThumbnailCapturing.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SettingsSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SettingsSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TickSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TickSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.NaturalResourcesLifecycle">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.NaturalResourcesLifecycle.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BlockSystemNavigation">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BlockSystemNavigation.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.HttpApiSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.HttpApiSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WorkshopsUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WorkshopsUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BuildingAvailability">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BuildingAvailability.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WindSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WindSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GameSaveRuntimeSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GameSaveRuntimeSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.AccessibleNavigation">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.AccessibleNavigation.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Autosaving">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Autosaving.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WorkerTypesUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WorkerTypesUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TutorialSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TutorialSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SettlementNameSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SettlementNameSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.HazardousWeatherSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.HazardousWeatherSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.CharactersBatchControl">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.CharactersBatchControl.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapEditorNaturalResources">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MapEditorNaturalResources.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.OptionsGame">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.OptionsGame.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TerrainLevelValidation">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TerrainLevelValidation.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.NaturalResourcesMoisture">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.NaturalResourcesMoisture.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.DeteriorationSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.DeteriorationSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapEditorHazardousWeatherUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MapEditorHazardousWeatherUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WebNavigation">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WebNavigation.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.PowerBatchControl">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.PowerBatchControl.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GameWonderCompletionUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GameWonderCompletionUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.NaturalResourcesContaminationUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.NaturalResourcesContaminationUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SaveThumbnail">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SaveThumbnail.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Emptying">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Emptying.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TubeSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TubeSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.NavigationUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.NavigationUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BuildingsUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BuildingsUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Handlebars">
+      <HintPath>Assets/Plugins/Timberborn/Handlebars.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.InputSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.InputSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BlueprintPrefabSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BlueprintPrefabSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Healthcare">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Healthcare.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TutorialSettingsSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TutorialSettingsSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BuilderPrioritySystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BuilderPrioritySystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WaterSourceSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WaterSourceSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.PrioritySystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.PrioritySystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.PlatformUtilities">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.PlatformUtilities.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapEditorScene">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MapEditorScene.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.EnterableSystem.Editor">
+      <HintPath>Assets/Tools/ImportedAssets/Editor/Resources/EditorDll/Timberborn.EnterableSystem.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GoodStackSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GoodStackSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.NaturalResourcesModelSystem.Editor">
+      <HintPath>Assets/Tools/ImportedAssets/Editor/Resources/EditorDll/Timberborn.NaturalResourcesModelSystem.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Growing">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Growing.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SimulationSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SimulationSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.PopulationWorkStatistics">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.PopulationWorkStatistics.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Stockpiles">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Stockpiles.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GoodStackSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GoodStackSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TimbermeshAnimations">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TimbermeshAnimations.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapMetadataSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MapMetadataSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.RelationSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.RelationSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.DistanceHeatmap">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.DistanceHeatmap.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TimbermeshAnimations.Editor">
+      <HintPath>Assets/Tools/ImportedAssets/Editor/Resources/EditorDll/Timberborn.TimbermeshAnimations.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ActivatorSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ActivatorSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ModularShafts">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ModularShafts.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ResourceCountingSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ResourceCountingSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BonusSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BonusSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MechanicalSystemHighlighting">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MechanicalSystemHighlighting.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Wellbeing">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Wellbeing.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GameOverUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GameOverUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.PopulationUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.PopulationUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Attractions">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Attractions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BlockSystem.Editor">
+      <HintPath>Assets/Tools/ImportedAssets/Editor/Resources/EditorDll/Timberborn.BlockSystem.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Castle.Core">
+      <HintPath>Assets/Plugins/Timberborn/Castle.Core.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GatheringUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GatheringUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ModdingUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ModdingUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ZiplineSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ZiplineSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TransformControl">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TransformControl.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Text.Encodings.Web">
+      <HintPath>Assets/Plugins/Timberborn/System.Text.Encodings.Web.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WorkplacesBatchControl">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WorkplacesBatchControl.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Physics">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Physics.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.PrefabOptimization">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.PrefabOptimization.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WonderPlanes">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WonderPlanes.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapThumbnailCapturingUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MapThumbnailCapturingUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Analytics">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Analytics.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ThumbnailCapturing">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ThumbnailCapturing.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TemplateAttachmentSystem.Editor">
+      <HintPath>Assets/Tools/ImportedAssets/Editor/Resources/EditorDll/Timberborn.TemplateAttachmentSystem.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.QuickNotificationSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.QuickNotificationSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.RangedEffectBuildingUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.RangedEffectBuildingUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces">
+      <HintPath>Assets/Plugins/Timberborn/Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.VersioningSerialization">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.VersioningSerialization.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WaterSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WaterSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BeaversUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BeaversUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.AutomationBuildingsUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.AutomationBuildingsUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SceneLoading">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SceneLoading.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SelectionSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SelectionSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BlockAndTerrainLoadValidation">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BlockAndTerrainLoadValidation.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapEditorNaturalResourcesUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MapEditorNaturalResourcesUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Versioning">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Versioning.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SoilMoistureSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SoilMoistureSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapStateSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MapStateSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TextureOperations">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TextureOperations.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TerrainUndoSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TerrainUndoSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.EnterableSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.EnterableSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.CharacterControlSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.CharacterControlSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ConstructionSites">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ConstructionSites.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WorkshopsEffects">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WorkshopsEffects.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Ruins">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Ruins.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BuildingTools">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BuildingTools.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Benchmarking">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Benchmarking.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.CameraWorldState">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.CameraWorldState.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.CharacterControlSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.CharacterControlSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.NeedApplicationUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.NeedApplicationUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WonderCompletion">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WonderCompletion.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Options">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Options.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TerrainQueryingSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TerrainQueryingSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.AccessibilitySettingsSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.AccessibilitySettingsSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ForestryEffects">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ForestryEffects.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WorkerTypes">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WorkerTypes.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WalkingSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WalkingSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.DistributionSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.DistributionSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Bindito.Core">
+      <HintPath>Assets/Plugins/Timberborn/Bindito.Core.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.StockpilePrioritySystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.StockpilePrioritySystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BlockSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BlockSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SoundSettingsSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SoundSettingsSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.PowerManagement">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.PowerManagement.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Hauling">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Hauling.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.NewGameConfigurationSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.NewGameConfigurationSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.FileSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.FileSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GameSaveRepositorySystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GameSaveRepositorySystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BeaverContaminationSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BeaverContaminationSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapEditorConstructionGuidelinesUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MapEditorConstructionGuidelinesUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SoilContaminationSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SoilContaminationSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Diagnostics">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Diagnostics.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BlockObjectToolsUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BlockObjectToolsUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapEditorBrushesUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MapEditorBrushesUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapThumbnailOverlaySystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MapThumbnailOverlaySystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GridTraversing">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GridTraversing.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SoundSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SoundSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SaveSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SaveSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BenchmarkingUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BenchmarkingUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GameCycleSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GameCycleSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.RecoveredGoodSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.RecoveredGoodSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ApplicationLifetime">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ApplicationLifetime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Multithreading">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Multithreading.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.DeconstructionSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.DeconstructionSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Bindito.Unity">
+      <HintPath>Assets/Plugins/Timberborn/Bindito.Unity.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WaterSystemRenderingUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WaterSystemRenderingUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.CharacterMovementSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.CharacterMovementSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.UnityEngineSpecs">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.UnityEngineSpecs.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WorkSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WorkSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Modding">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Modding.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Gathering">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Gathering.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.AnalyticsUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.AnalyticsUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ToolPanelSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ToolPanelSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ToolButtonSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ToolButtonSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BlockObjectAccesses">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BlockObjectAccesses.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.DecalSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.DecalSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BottomBarSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BottomBarSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.NeedSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.NeedSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BuildingsReachability">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BuildingsReachability.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GrowingUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GrowingUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Demolishing">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Demolishing.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SteamStoreSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SteamStoreSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Moq">
+      <HintPath>Assets/Plugins/Timberborn/Moq.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BehaviorSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BehaviorSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WaterSourceSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WaterSourceSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WaterSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WaterSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MainMenuModdingUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MainMenuModdingUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MechanicalSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MechanicalSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WaterBrushesUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WaterBrushesUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ZiplineSystem.Editor">
+      <HintPath>Assets/Tools/ImportedAssets/Editor/Resources/EditorDll/Timberborn.ZiplineSystem.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Intro">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Intro.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.DeteriorationSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.DeteriorationSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.DebuggingUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.DebuggingUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Fields">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Fields.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapEditorTickSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MapEditorTickSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WaterBuildings.Editor">
+      <HintPath>Assets/Tools/ImportedAssets/Editor/Resources/EditorDll/Timberborn.WaterBuildings.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapEditorUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MapEditorUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SteamWorkshopContent">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SteamWorkshopContent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WindSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WindSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.CarryingUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.CarryingUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ExplosionsUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ExplosionsUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Coordinates">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Coordinates.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WorldPersistence">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WorldPersistence.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SteamOSUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SteamOSUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ApplicationSettingsSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ApplicationSettingsSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TerrainSystemRendering">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TerrainSystemRendering.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GoodConsumingBuildingSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GoodConsumingBuildingSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BuildingStatuses">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BuildingStatuses.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.UnityEngineSpecs.Editor">
+      <HintPath>Assets/Tools/ImportedAssets/Editor/Resources/EditorDll/Timberborn.UnityEngineSpecs.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WellbeingUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WellbeingUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapEditorDemolishingUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MapEditorDemolishingUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Timbermesh">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Timbermesh.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SteamWorkshop">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SteamWorkshop.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.NeedSuspending">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.NeedSuspending.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BuilderHubSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BuilderHubSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GameDistrictsBatchControl">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GameDistrictsBatchControl.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.InputSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.InputSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SteamWorkshopMapDownloading">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SteamWorkshopMapDownloading.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.PowerManagementUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.PowerManagementUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ZiplineSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ZiplineSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ConstructionMode">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ConstructionMode.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.CoreUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.CoreUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapEditorStartup">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MapEditorStartup.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="LINQtoCSV">
+      <HintPath>Assets/Plugins/Timberborn/LINQtoCSV.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MortalComponents">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MortalComponents.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SettlementNameSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SettlementNameSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ExperimentalModeSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ExperimentalModeSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.RecoverableGoodSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.RecoverableGoodSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GameGoods">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GameGoods.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MultithreadingAnalysis">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MultithreadingAnalysis.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GameDistrictsUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GameDistrictsUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TimbermeshMaterials">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TimbermeshMaterials.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WorkSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WorkSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Metrics">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Metrics.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.EntityPanelSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.EntityPanelSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.CSharp">
+      <HintPath>Assets/Plugins/Timberborn/Microsoft.CSharp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SkySystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SkySystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TimbermeshTools.Editor">
+      <HintPath>Assets/Tools/ImportedAssets/Editor/Resources/EditorDll/Timberborn.TimbermeshTools.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="com.rlabrecque.steamworks.net">
+      <HintPath>Assets/Plugins/Timberborn/com.rlabrecque.steamworks.net.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TimbermeshEditorTools">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TimbermeshEditorTools.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.PowerGenerationUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.PowerGenerationUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Text.Json">
+      <HintPath>Assets/Plugins/Timberborn/System.Text.Json.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ModManagerSceneUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ModManagerSceneUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WalkingSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WalkingSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SingletonSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SingletonSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WondersUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WondersUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.FactionGoalsSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.FactionGoalsSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapRepositorySystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MapRepositorySystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Terraforming">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Terraforming.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.CharactersUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.CharactersUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ScienceSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ScienceSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.AlertPanelSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.AlertPanelSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.DemolishingUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.DemolishingUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WaterSourceRendering">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WaterSourceRendering.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.RuinsNavigation">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.RuinsNavigation.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.EntityNaming">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.EntityNaming.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MapSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MapSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MechanicalSystem.Editor">
+      <HintPath>Assets/Tools/ImportedAssets/Editor/Resources/EditorDll/Timberborn.MechanicalSystem.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.EventLog">
+      <HintPath>Assets/Plugins/Timberborn/System.Diagnostics.EventLog.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TemplateCollectionSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TemplateCollectionSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MortalSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MortalSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SteamWorkshopModDownloadingUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SteamWorkshopModDownloadingUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Carrying">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Carrying.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TimeSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TimeSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.InventorySystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.InventorySystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Cutting">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Cutting.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.YieldingUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.YieldingUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Particles">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Particles.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.InventorySystemBatchControl">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.InventorySystemBatchControl.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BuildingDoorsteps">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BuildingDoorsteps.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.DiagnosticsUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.DiagnosticsUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GameSceneLoading">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GameSceneLoading.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SpriteOperations">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SpriteOperations.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.DeconstructionSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.DeconstructionSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.LaborSystemInitialization">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.LaborSystemInitialization.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WorkerOutfitSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WorkerOutfitSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.CommandLine">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.CommandLine.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SteamOverlaySystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SteamOverlaySystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WeatherSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WeatherSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ModdingAssets">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ModdingAssets.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.ZiplineMovementSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.ZiplineMovementSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.CameraSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.CameraSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.DeathSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.DeathSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.KeyBindingSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.KeyBindingSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.NotificationSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.NotificationSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.AutomationUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.AutomationUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.GameExitSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.GameExitSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.WaterObjects">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.WaterObjects.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MergeableObjects">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MergeableObjects.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MultithreadingAnalysisUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MultithreadingAnalysisUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.AreaSelectionSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.AreaSelectionSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BlueprintUISystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BlueprintUISystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Buildings.Editor">
+      <HintPath>Assets/Tools/ImportedAssets/Editor/Resources/EditorDll/Timberborn.Buildings.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.DecalSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.DecalSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BonusSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BonusSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.CharactersGame">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.CharactersGame.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.FeatureToggleSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.FeatureToggleSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Planting">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Planting.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Explosions">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Explosions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Characters">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Characters.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BuildingsNavigation">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BuildingsNavigation.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.UILayoutSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.UILayoutSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.StoreSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.StoreSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Brushes">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Brushes.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.CharacterModelSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.CharacterModelSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.Forestry">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.Forestry.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.TooltipSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.TooltipSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.BaseComponentSystem">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.BaseComponentSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.MechanicalSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.MechanicalSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Timberborn.SettingsSystemUI">
+      <HintPath>Assets/Plugins/Timberborn/Timberborn.SettingsSystemUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="netstandard">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/ref/2.1.0/netstandard.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.Win32.Primitives">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/Microsoft.Win32.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.AppContext">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.AppContext.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Buffers">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Buffers.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Collections.Concurrent">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Collections.Concurrent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Collections.NonGeneric">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Collections.NonGeneric.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Collections.Specialized">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Collections.Specialized.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Collections">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Collections.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ComponentModel.EventBasedAsync">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ComponentModel.EventBasedAsync.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ComponentModel.Primitives">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ComponentModel.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ComponentModel.TypeConverter">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ComponentModel.TypeConverter.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ComponentModel">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ComponentModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Console">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Console.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Data.Common">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Data.Common.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.Contracts">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.Contracts.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.Debug">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.Debug.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.FileVersionInfo">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.FileVersionInfo.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.Process">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.Process.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.StackTrace">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.StackTrace.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.TextWriterTraceListener">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.TextWriterTraceListener.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.Tools">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.Tools.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.TraceSource">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.TraceSource.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.Tracing">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Diagnostics.Tracing.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Drawing.Primitives">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Drawing.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Dynamic.Runtime">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Dynamic.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Globalization.Calendars">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Globalization.Calendars.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Globalization.Extensions">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Globalization.Extensions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Globalization">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Globalization.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.Compression.ZipFile">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.Compression.ZipFile.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.Compression">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.Compression.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.FileSystem.DriveInfo">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.FileSystem.DriveInfo.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.FileSystem.Primitives">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.FileSystem.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.FileSystem.Watcher">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.FileSystem.Watcher.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.FileSystem">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.FileSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.IsolatedStorage">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.IsolatedStorage.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.MemoryMappedFiles">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.MemoryMappedFiles.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.Pipes">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.Pipes.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.UnmanagedMemoryStream">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.UnmanagedMemoryStream.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.IO.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Linq.Expressions">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Linq.Expressions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Linq.Parallel">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Linq.Parallel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Linq.Queryable">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Linq.Queryable.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Linq">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Linq.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Memory">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Memory.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Http">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Http.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.NameResolution">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.NameResolution.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.NetworkInformation">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.NetworkInformation.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Ping">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Ping.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Primitives">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Requests">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Requests.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Security">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Security.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Sockets">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.Sockets.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.WebHeaderCollection">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.WebHeaderCollection.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.WebSockets.Client">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.WebSockets.Client.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.WebSockets">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Net.WebSockets.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Numerics.Vectors">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Numerics.Vectors.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ObjectModel">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ObjectModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Reflection.DispatchProxy">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.DispatchProxy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Reflection.Emit.ILGeneration">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Emit.ILGeneration.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Reflection.Emit.Lightweight">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Emit.Lightweight.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Reflection.Emit">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Emit.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Reflection.Extensions">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Extensions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Reflection.Primitives">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Reflection">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Reflection.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Resources.Reader">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Resources.Reader.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Resources.ResourceManager">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Resources.ResourceManager.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Resources.Writer">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Resources.Writer.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.VisualC">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.CompilerServices.VisualC.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Extensions">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Extensions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Handles">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Handles.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.InteropServices.RuntimeInformation">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.InteropServices.RuntimeInformation.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.InteropServices">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.InteropServices.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Numerics">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Numerics.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization.Formatters">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Serialization.Formatters.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization.Json">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Serialization.Json.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization.Primitives">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Serialization.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization.Xml">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.Serialization.Xml.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.Claims">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Claims.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Algorithms">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.Algorithms.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Csp">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.Csp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Encoding">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.Encoding.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Primitives">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.X509Certificates">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Cryptography.X509Certificates.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.Principal">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.Principal.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.SecureString">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Security.SecureString.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Text.Encoding.Extensions">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Text.Encoding.Extensions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Text.Encoding">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Text.Encoding.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Text.RegularExpressions">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Text.RegularExpressions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading.Overlapped">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Overlapped.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Tasks.Extensions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Parallel">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Tasks.Parallel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading.Tasks">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Tasks.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading.Thread">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Thread.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading.ThreadPool">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.ThreadPool.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading.Timer">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.Timer.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Threading.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ValueTuple">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.ValueTuple.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.ReaderWriter">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.ReaderWriter.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.XDocument">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XDocument.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.XPath.XDocument">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XPath.XDocument.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.XPath">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XPath.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.XmlDocument">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XmlDocument.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.XmlSerializer">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netstandard/System.Xml.XmlSerializer.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.InteropServices.WindowsRuntime">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/Extensions/2.0.0/System.Runtime.InteropServices.WindowsRuntime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ComponentModel.Composition">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.ComponentModel.Composition.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Core.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Data">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Data.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Drawing">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Drawing.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.Compression.FileSystem">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.IO.Compression.FileSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Net.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Numerics">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Numerics.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Runtime.Serialization.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ServiceModel.Web">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.ServiceModel.Web.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Transactions">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Transactions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Web.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Windows">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Windows.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Xml.Linq.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.Serialization">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Xml.Serialization.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.Xml.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="mscorlib">
+      <HintPath>/media/brickyboy/Backup/Unity/Hub/Editors/6000.3.6f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/mscorlib.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.UI">
+      <HintPath>Library/ScriptAssemblies/UnityEditor.UI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>Library/ScriptAssemblies/UnityEngine.UI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+  </ItemGroup>
+  <Import Project="Sdk.targets" Sdk="Microsoft.NET.Sdk" />
+  <ItemGroup>
+    <ProjectCapability Remove="LaunchProfiles" />
+    <ProjectCapability Remove="SharedProjectReferences" />
+    <ProjectCapability Remove="ReferenceManagerSharedProjects" />
+    <ProjectCapability Remove="ReferenceManagerProjects" />
+    <ProjectCapability Remove="COMReferences" />
+    <ProjectCapability Remove="ReferenceManagerCOM" />
+    <ProjectCapability Remove="AssemblyReferences" />
+    <ProjectCapability Remove="ReferenceManagerAssemblies" />
+  </ItemGroup>
+</Project>

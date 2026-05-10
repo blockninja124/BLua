@@ -1,0 +1,9 @@
+{
+  "Name": "BLua",
+  "Version": "0.1",
+  "Id": "Blockninja.Mods.Blua",
+  "MinimumGameVersion": "1.0.0.0",
+  "Description": "",
+  "RequiredMods": [],
+  "OptionalMods": []
+}
