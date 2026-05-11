@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using Timberborn.Automation;
 using Timberborn.AutomationBuildings;
 using Timberborn.AutomationBuildingsUI;
@@ -29,7 +30,11 @@ namespace Mods.BLua.Scripts.Scripter.UI
         public bool _showInputB;
         public Automator _lastInputB;
         public TextField _textField;
+        
+        private VisualElement _inputsContainer;
+        private readonly List<TransmitterSelector> _inputSelectors = new();
 
+        
         public ScripterFragment(
           VisualElementLoader visualElementLoader,
           DropdownItemsSetter dropdownItemsSetter,
@@ -46,6 +51,14 @@ namespace Mods.BLua.Scripts.Scripter.UI
 
         public VisualElement InitializeFragment()
         {
+          for (int i = 0; i < 4; i++)
+          {
+            this._inputSelectors.Add(new TransmitterSelector());
+          }
+
+          this._inputsContainer = this._root.Q<VisualElement>("InputsContainer", (string) null);
+
+          
           this._root = this._visualElementLoader.LoadVisualElement("Game/EntityPanel/ScripterFragment");
           this._textField = this._root.Q<TextField>("Code", (string) null);
           this._modeDropdown = this._root.Q<Dropdown>("Mode", (string) null);
@@ -73,6 +86,13 @@ namespace Mods.BLua.Scripts.Scripter.UI
 
         public void UpdateFragment()
         {
+          foreach (var inp in this._inputs)
+          {
+            if (inp._owner == null)
+            {
+              inp.Show(this._relay);
+            }
+          }
           if (!(bool) (BaseComponent) this._relay)
             return;
           this._inputASelector.UpdateStateIcon();
