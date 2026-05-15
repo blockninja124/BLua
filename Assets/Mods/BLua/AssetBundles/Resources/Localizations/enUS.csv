@@ -1,4 +1,4 @@
 ID,Text,Comment
 Building.Scripter.DisplayName,Scripter,
-Building.Scripter.Description,Boils berries into jam for further processing.,
-Building.Scripter.FlavorDescription,"The pot had to be closed up after too many sweet-toothed beavers have been tempted by the delicious jam.",
+Building.Scripter.Description,Allows the controlling of automation via Lua scripts,
+Building.Scripter.FlavorDescription,"Some say the reason hoomans failed was because of Lua's 1 based indexing...",

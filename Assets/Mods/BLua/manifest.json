@@ -1,9 +1,9 @@
 {
   "Name": "BLua",
-  "Version": "0.1",
+  "Version": "1.0",
   "Id": "Blockninja.Mods.Blua",
   "MinimumGameVersion": "1.0.0.0",
-  "Description": "",
+  "Description": "Adds the Scripter, a block to control automation with Lua scripts!",
   "RequiredMods": [],
   "OptionalMods": []
 }

@@ -6,10 +6,10 @@ using Timberborn.BlueprintSystem;
 namespace Mods.BLua.Scripts.Scripter
 {
     
-    public record ScripterSpec : ComponentSpec, IEquatable<
-#nullable disable
-        ScripterSpec>
-    {
+    public record ScripterSpec : ComponentSpec {
+        [Serialize]
+        public string Text { get; set; }
+        
         protected override 
 #nullable enable
             Type EqualityContract => typeof (ScripterSpec);

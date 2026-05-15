@@ -1,144 +1,203 @@
 using System;
+using System.Threading.Tasks;
+using Lua;
+using Lua.Standard;
 using Timberborn.Automation;
 using Timberborn.AutomationBuildings;
 using Timberborn.BaseComponentSystem;
 using Timberborn.DuplicationSystem;
+using Timberborn.EntityNaming;
+using Timberborn.Illumination;
 using Timberborn.Persistence;
 using Timberborn.WorldPersistence;
+using UnityEngine;
 
 namespace Mods.BLua.Scripts.Scripter
 {
     public class Scripter : BaseComponent,
         IAwakableComponent,
         IPersistentEntity,
-        IDuplicable<Relay>,
-        IDuplicable,
+        IDuplicable<Scripter>,
         ICombinationalTransmitter,
-        ITransmitter
+        ISamplingTransmitter
     {
-        public static readonly ComponentKey RelayKey = new ComponentKey(nameof (Relay));
-        public static readonly PropertyKey<RelayMode> ModeKey = new PropertyKey<RelayMode>(nameof (Mode));
-        public static readonly PropertyKey<Automator> InputAKey = new PropertyKey<Automator>(nameof (InputA));
-        public static readonly PropertyKey<Automator> InputBKey = new PropertyKey<Automator>(nameof (InputB));
-        public readonly ReferenceSerializer _referenceSerializer;
-        public AutomatorConnection _inputA;
-        public AutomatorConnection _inputB;
-        public Automator _automator;
+        public static readonly PropertyKey<string> TextInputKey = new (nameof (TextInput));
+        public string TextInput { get; set; }
+        
+        private Automator _automator;        
+        private readonly AutomatorRegistry _automatorRegistry;
+        private ScripterSpec _scripterSpec;
+        private bool _infiniteLoop;
+        private CustomizableIlluminator _customIlluminator;
+        private Illuminator _illuminator;
 
-        public RelayMode Mode { get; set; }
-
-        public Scripter(ReferenceSerializer referenceSerializer)
+        public Scripter(AutomatorRegistry automatorRegistry)
         {
-          this._referenceSerializer = referenceSerializer;
+          _automatorRegistry = automatorRegistry;
         }
-
-        public Automator InputA => this._inputA.Transmitter;
-
-        public Automator InputB => this._inputB.Transmitter;
-
-        public bool UsesInputB
+        
+        public void SetTextInput(string value)
         {
-          get
-          {
-            switch (this.Mode)
-            {
-              case RelayMode.Not:
-                return false;
-              case RelayMode.And:
-                return true;
-              case RelayMode.Or:
-                return true;
-              case RelayMode.Xor:
-                return true;
-              case RelayMode.Passthrough:
-                return false;
-              default:
-                throw new ArgumentOutOfRangeException($"Unexpected value: {this.Mode}");
-            }
-          }
+          if (TextInput == value)
+            return;
+          _infiniteLoop = false;
+          TextInput = value;
+          Evaluate();
         }
 
         public void Awake()
         {
-          this._automator = this.GetComponent<Automator>();
-          this._inputA = this._automator.AddInput();
-          this._inputB = this._automator.AddInput();
+          _automator = GetComponent<Automator>();
+          _scripterSpec = GetComponent<ScripterSpec>();
+          _customIlluminator = GetComponent<CustomizableIlluminator>();
+          _illuminator = GetComponent<Illuminator>();
         }
 
         public void Save(IEntitySaver entitySaver)
         {
           IObjectSaver component = entitySaver.GetComponent(Relay.RelayKey);
-          component.Set<RelayMode>(Relay.ModeKey, this.Mode);
-          if ((bool) (BaseComponent) this.InputA)
-            component.Set<Automator>(Relay.InputAKey, this.InputA, this._referenceSerializer.Of<Automator>());
-          if (!(bool) (BaseComponent) this.InputB)
-            return;
-          component.Set<Automator>(Relay.InputBKey, this.InputB, this._referenceSerializer.Of<Automator>());
+          component.Set(TextInputKey, TextInput);
         }
 
         public void Load(IEntityLoader entityLoader)
         {
           IObjectLoader component = entityLoader.GetComponent(Relay.RelayKey);
-          this.Mode = component.Get<RelayMode>(Relay.ModeKey);
-          Automator transmitter1;
-          if (component.Has<Automator>(Relay.InputAKey) && component.GetObsoletable<Automator>(Relay.InputAKey, this._referenceSerializer.Of<Automator>(), out transmitter1))
-            this._inputA.Connect(transmitter1);
-          Automator transmitter2;
-          if (!this.UsesInputB || !component.Has<Automator>(Relay.InputBKey) || !component.GetObsoletable<Automator>(Relay.InputBKey, this._referenceSerializer.Of<Automator>(), out transmitter2))
-            return;
-          this._inputB.Connect(transmitter2);
+          TextInput = component.Has(TextInputKey) ? component.Get(TextInputKey) : "";
         }
 
-        public void DuplicateFrom(Relay source)
+        public void DuplicateFrom(Scripter source)
         {
-          this.SetMode(source.Mode);
-          this._inputA.Connect(source.InputA);
-          this._inputB.Connect(source.InputB);
-          this.Evaluate();
+          TextInput = source.TextInput;
+          Evaluate();
         }
 
-        public void SetMode(RelayMode relayMode)
+        public void Sample()
         {
-          this.Mode = relayMode;
-          if (!this.UsesInputB)
-            this._inputB.Disconnect();
-          this.Evaluate();
-        }
-
-        public void SetInputA(Automator automator) => this._inputA.Connect(automator);
-
-        public void SetInputB(Automator automator)
-        {
-          if (!this.UsesInputB)
-            return;
-          this._inputB.Connect(automator);
-        }
-
-        public void Evaluate()
-        {
-          Automator automator = this._automator;
-          bool state;
-          switch (this.Mode)
+          if (!_infiniteLoop)
           {
-            case RelayMode.Not:
-              state = !this._inputA.BooleanState;
-              break;
-            case RelayMode.And:
-              state = this._inputA.BooleanState && this._inputB.BooleanState;
-              break;
-            case RelayMode.Or:
-              state = this._inputA.BooleanState || this._inputB.BooleanState;
-              break;
-            case RelayMode.Xor:
-              state = this._inputA.BooleanState ^ this._inputB.BooleanState;
-              break;
-            case RelayMode.Passthrough:
-              state = this._inputA.BooleanState;
-              break;
-            default:
-              throw new ArgumentOutOfRangeException($"Unexpected value: {this.Mode}");
+            Evaluate();
           }
-          automator.SetState(state);
         }
+
+        async public void Evaluate()
+        {
+          try
+          {
+            // Create a LuaState
+            var state = LuaState.Create();
+
+            state.OpenStandardLibraries();
+
+            state.Environment["getAuto"] = new LuaFunction((context, ct) =>
+            {
+              var arg0 = context.GetArgument<string>(0);
+              var name = GenerateSortableEntityName(arg0);
+
+              Automator tempAutomator = null;
+              foreach (var automatorRegistrySortedTransmitterId in _automatorRegistry._sortedTransmitterIds)
+              {
+                if (automatorRegistrySortedTransmitterId.Key.SortableName == name)
+                {
+                  tempAutomator =
+                    _automatorRegistry.FindTransmitterById(automatorRegistrySortedTransmitterId.Key.EntityId);
+                  break;
+                }
+              }
+
+              if (tempAutomator == null)
+              {
+                _infiniteLoop = true;
+                throw new LuaRuntimeException(state, new Exception("Automator '" + arg0 + "' not found"));
+              }
+
+              context.Return(tempAutomator.State == AutomatorState.On);
+
+              return new(1);
+            });
+
+            state.Environment["setColor"] = new LuaFunction((context, ct) => 
+              {
+                var arg0 = context.GetArgument<string>(0);
+
+                if (ColorUtility.TryParseHtmlString(arg0, out var color))
+                {
+                  _customIlluminator.SetCustomColor(color);
+                  _customIlluminator.SetIsCustomized(true);
+                }
+                else
+                {
+                  throw new LuaRuntimeException(state, new Exception("Unknown color: '" + arg0 + "'"));
+                }
+                
+                
+                return new(0);
+              }
+            );
+
+            state.Environment["setColorRGB"] = new LuaFunction((context, ct) =>
+            {
+              var arg0 = context.GetArgument<float>(0);
+              var arg1 = context.GetArgument<float>(1);
+              var arg2 = context.GetArgument<float>(2);
+
+              _customIlluminator.SetCustomColor(new Color(arg0, arg1, arg2));
+              _customIlluminator.SetIsCustomized(true);
+
+              return new(0);
+            });
+
+            state.Environment["setColorStrength"] = new LuaFunction((context, ct) => 
+              {
+                var arg0 = context.GetArgument<float>(0);
+
+                _illuminator.SetStrength(arg0/10);
+                
+                return new(0);
+              }
+            );
+            
+          var luaTask = Task.Run(async () => await state.DoStringAsync(TextInput).AsTask());
+
+            if (await Task.WhenAny(luaTask, Task.Delay(1000)) == luaTask)
+            {
+              var result = await luaTask;
+
+              if (result.Length == 0)
+              {
+                throw new LuaRuntimeException(state, new Exception("Script did not return a bool value"));
+              }
+              var value = result[0].Read<bool>();
+
+              _automator.SetState(value);
+              if (_scripterSpec != null)
+              {
+                _scripterSpec.Text = "";
+              }
+            }
+            else
+            {
+              throw new LuaRuntimeException(
+                state,
+                new Exception("Script timed out after 1 second"));
+            }
+          }
+          catch (Exception e)
+          {
+            if (_scripterSpec != null)
+            {
+              _scripterSpec.Text = e.Message;
+            }
+            
+            Debug.Log("Scripter error:");
+            Debug.Log(e.Message);
+            _automator.SetState(false);
+          }
+        }
+        
+        private static string GenerateSortableEntityName(string name)
+        {
+          return NamedEntity.DigitsRegex.Replace(name,  (digits => digits.Value.PadLeft(5, '0')));
+        }
+        
     }
 }
