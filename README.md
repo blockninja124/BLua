@@ -30,3 +30,7 @@ Sets the light color of the scripter. Uses a float value between 0 and 1 for red
 `setColorStrength(float)`
 
 Sets the brightness of the scripters light. Uses a range of 0 to 10.
+
+---
+
+This was made for the [Timberborn mod contest](https://store.steampowered.com/news/app/1062090/view/502856256328827000)
