@@ -1,16 +1,32 @@
-<div align="center">
-  <img width="480" src="modding-tools-logo.png" />
-  <br><br>
-</div>
+# BLua
 
-Welcome to the official Timberborn Modding Tools repository. This Unity project provides all the necessary tools and scripts to help you create and build your own mods for Timberborn.
+_A timberborn mod_
 
-It allows you to:
-* Import Timberborn DLLs and assets automatically.
-* Build mods directly into the correct folder structure.
-* Explore example mods that demonstrate common modding workflows.
+[Steam workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3726189805)
 
-For detailed information about the entire Timberborn modding system - including Blueprints, translations, assets, UI, coding and debugging - visit the official wiki:  
-https://github.com/mechanistry/timberborn-modding/wiki
+**Adds the Scripter, a block to control automation with Lua scripts!**
 
-The wiki covers both Unity-based workflows (using these tools) and non-Unity modding approaches (via JSON and DLL modifications).
+This new block costs **1.5k science** to unlock, costs Metal Beams + Extract + Bot heads to build. This high cost is because of its pretty overpowered nature, it can entirely replace multiple relays, with its only limit being a single output per scripter block.
+
+In the block you can write a Lua script, using all of the standard lua api. You must finish by returning a boolean to set the automation output value of the scripter.
+
+---
+
+Some additional functions have been added to the Lua api, for use in automation:
+
+`getAuto(string): boolean`
+
+Gets an automation block by its string name, and returns the boolean state of that block.
+For example `return getAuto("Weather Station 1")` would simply mirror the value of the weather station 1.
+
+`setColor(string)`
+
+Sets the light color of the scripter. Can use either color names ("red", "green", etc) or a hex code ("#RRGGBB")
+
+`setColorRGB(float, float, float)`
+
+Sets the light color of the scripter. Uses a float value between 0 and 1 for red, green and blue values.
+
+`setColorStrength(float)`
+
+Sets the brightness of the scripters light. Uses a range of 0 to 10.
