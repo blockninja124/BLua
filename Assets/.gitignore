@@ -1,0 +1,54 @@
+# Game and Harmony files: not yours to share
+Timberborn.*.dll
+Unity.*.dll
+UnityEngine*.dll
+Bindito.*.dll
+0Harmony.dll
+Timberborn_Data/
+Blueprints.zip
+/Assets/Plugins*
+
+# Saves, logs and error reports
+*.timber
+*.log
+Error reports/
+
+# C# build output
+bin/
+obj/
+.build/
+staging/
+*.pdb
+
+# Unity project (official modding tools)
+/Library/
+/Temp/
+/Logs/
+/UserSettings/
+/Build/
+/Builds/
+# Remove the # below only if Unity makes these files for you
+#*.csproj
+#*.sln
+
+# Blender backups
+*.blend[1-9]
+
+# Editors and system files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python tools
+__pycache__/
+.venv/
+
+# Passwords and keys
+.env
+*.key
+*.pfx
